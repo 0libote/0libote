@@ -17,7 +17,7 @@
 
 **`311IJH`**
 
-Join Muse at [muse.ai/join](https://muse.ai/join) and redeem the code in Settings within 48 hours of joining. Muse shows the current offer there at the time you redeem it.
+Join Muse at [muse.ai/join](https://muse.ai/join) and redeem the code in Settings within 48 hours of joining, and we both get 1 billion Muse tokens.
 
 </div>
 
