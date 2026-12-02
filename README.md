@@ -8,22 +8,6 @@
 
 ---
 
-## Try Muse, my personal AI agent
-
-<div align="center">
-
-**Take a look at Muse, your personal AI agent.**
-
-Redeem my code in Settings within 48 hours of joining and we will both get **1 billion Muse tokens**.
-
-### `311IJH`
-
-[![Join Muse](https://img.shields.io/badge/Join%20Muse-muse.ai-6c5ce7?style=for-the-badge&logo=sparkles&logoColor=white)](https://muse.ai/join)
-
-</div>
-
----
-
 ## What I'm building
 
 <table>
@@ -64,14 +48,3 @@ Redeem my code in Settings within 48 hours of joining and we will both get **1 b
     </td>
   </tr>
 </table>
-
----
-
-## Stats
-
-<div align="center">
-
-  [![GitHub stats](https://github-readme-stats.vercel.app/api?username=0libote&show_icons=true&theme=transparent&hide_border=true)](https://github.com/0libote)
-  [![Top languages](https://github-readme-stats.vercel.app/api/top-langs/?username=0libote&layout=compact&theme=transparent&hide_border=true)](https://github.com/0libote)
-
-</div>
