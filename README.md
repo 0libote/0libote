@@ -4,6 +4,21 @@
 
   **Building things for the web.**
 
+  [![Followers](https://img.shields.io/github/followers/0libote?style=for-the-badge)](https://github.com/0libote?tab=followers)
+  [![Stars](https://img.shields.io/github/stars/0libote?style=for-the-badge)](https://github.com/0libote)
+
+</div>
+
+---
+
+## Muse referral code
+
+<div align="center">
+
+**`311IJH`**
+
+Join Muse at [muse.ai/join](https://muse.ai/join) and redeem the code in Settings within 48 hours of joining. Muse shows the current offer there at the time you redeem it.
+
 </div>
 
 ---
@@ -48,3 +63,16 @@
     </td>
   </tr>
 </table>
+
+---
+
+## Stats
+
+<div align="center">
+
+  [![Profile details](https://github-profile-summary-cards.vercel.app/api/cards/profile-details?username=0libote&theme=default)](https://github.com/0libote)
+  [![Stats](https://github-profile-summary-cards.vercel.app/api/cards/stats?username=0libote&theme=default)](https://github.com/0libote)
+  [![Repos per language](https://github-profile-summary-cards.vercel.app/api/cards/repos-per-language?username=0libote&theme=default)](https://github.com/0libote)
+  [![Most commit language](https://github-profile-summary-cards.vercel.app/api/cards/most-commit-language?username=0libote&theme=default)](https://github.com/0libote)
+
+</div>
